@@ -18,8 +18,6 @@ The site itself has multiple alt tags used for each image embedded within the si
 
 ![PageSpeedResult](auditImages/finalaccessibilitycheck.png)
 
-![W3CValidation](auditImages/w3cFinalValidation.PNG)
-
 # Credit
 Every image within the site is a picture I have taken or grabbed from work I have done. There are no third party images used within the site.
 
