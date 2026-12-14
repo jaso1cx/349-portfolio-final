@@ -16,7 +16,7 @@ The site has multiple features, including a mobile-first approach to responsivne
 # Accessibility
 The site itself has multiple alt tags used for each image embedded within the site as well as a Performance and Accessibility score of 100.
 
-![PageSpeed Results](auditImages/finalaccessibilitycheck.png)
+![PageSpeed Results](auditImages/finalaccessibilitycheck.PNG)
 
 # Credit
 Every image within the site is a picture I have taken or grabbed from work I have done. There are no third party images used within the site.
