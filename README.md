@@ -6,14 +6,14 @@ Active Site: https://jason-cox-portfolio.netlify.app/
 This is a site detailing who I am, what I do, and as means to display the work I have done. It was built over the course of a single semester through a Web Development class at Michigan State University. It has helped me develop my knowledge in terms of front-end design as well as more practice and experience with markup and stylesheets.
 
 # Languages Used
-HTML
-CSS
-JavaScript
-sal.js (https://github.com/mciastek/sal)
+-HTML
+-CSS
+-JavaScript
+-sal.js (https://github.com/mciastek/sal)
 
 The site has multiple features, including a mobile-first approach to responsivness, the ability to enable and disable a dark mode via a button located within the header, and sal.js is utilized to create a fade in effect for when you load the site itself.
 
-# Accesibility
+# Accessibility
 The site itself has multiple alt tags used for each image embedded within the site as well as a Performance and Accessibility score of 100.
 
 ![PageSpeedResult](auditImages/finalaccessibilitycheck.png)
