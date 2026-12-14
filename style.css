@@ -254,6 +254,7 @@ article {
     background-color: var(--primary-bg);
     border: 2px solid var(--border-color);
     border-radius: 0.25em;
+    margin: 1em;
 }
 
 article p:last-child {
