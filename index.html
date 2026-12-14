@@ -13,39 +13,52 @@
 </head>
 <body>
     <header>
-        <a href="#"><img src="siteImages/me-holding-chicken.png" alt="Jason holding a chicken"></a>
-        <nav>
+        <a href="#" aria-label="Back to home"><img src="siteImages/me-holding-chicken.png" alt="Jason holding a chicken"></a>
+        <nav aria-label="Main navigation menu">
             <ul>
                 <li><a href="#about">About</a></li>
                 <li><a href="#projects">Projects</a></li>
                 <li><a href="#contact">Contact</a></li>
-                <button id="switchClick">Night Mode</button>
+                <li><button id="switchClick" type="button" aria-pressed="false">Night Mode</button></li>
             </ul>
         </nav>
     </header>
     <main data-sal="fade" data-sal-duration="800">
-        <section>
+        <section aria-label="introduction-header">
             <h1>Welcome to my site! My name is Jason Cox, I am an Information Science undergrad currently at Michigan State University.</h1>
         </section>
-        <section id="about">
+        <section id="about" aria-label="about-header">
             <h2>About</h2>
-            <p>I have a long standing interest in computers and their function that only continues to grow. Seeing and understanding all the behind the scenes bits and pieces of what makes this technology work is remarkable. In my time at MSU I have come to learn my passion lies in security. Cybercrime has only increased in recent years as technology advances and the spread of data online continues to reach immeasurable numbers. I hope to work in a field where I can not only challenge myself but work to create a positive impact through protecting peoples data and promoting the benefits of online security.</p>
-            <p>In a past year while attending Michigan State I worked with <a href="https://loom-lab.github.io/">Loom Lab</a> headed by Professor Morgan Vigil-Hayes from the College of Communication Arts and Sciences. During my time assisting Professor Vigil-Hayes, I helped with web development for CellWatch; an aggregation tool used to geographically represent the connectivity of broadband communications in direct comparison to the FCC's own broadband map. This tool's purpose is to present a verifiable way for internet users to be able to sumbit a challenge to the FCC in regard to their posted connectivity for a specific region. My role within the project was to implement a series of formulas which sought to aggregate and measure these connectivity KPIs based on stability and usability over space and time.</p>
-            <p>In my free time I am an avid player of Magic The Gathering, especially the commander format. I enjoy spending time putting together new deck strategies. Being able to build new synergies of cards and finding different avenues of success is immensely gratifying. Putting it into practice within a live game is even more so. On other occasions, I like to dabble with music DAWs <em>(Digital Audio Workstations)</em> and drumming. While still a novice in terms of my drumming ability, having the knowledge does aid in my creative process when it comes to rhythm and drum arrangements digitally.</p>
+            <p>I have a long-standing interest in computers and their function that only continues to grow. Seeing and understanding all the behind-the-scenes bits and pieces of what makes this technology work is remarkable.</p>
+            <p>In my time at MSU I have come to learn my passion lies in security. Cybercrime has only increased in recent years as technology advances and the spread of data online continues to reach immeasurable numbers.</p>
+            <p>I hope to work in a field where I can not only challenge myself but work to create a positive impact through protecting people's data and promoting the benefits of online security.</p>
+            <p>In a past year while attending Michigan State I worked with <a href="https://loom-lab.github.io/">Loom Lab</a>, headed by Professor Morgan Vigil-Hayes from the College of Communication Arts and Sciences. During my time assisting Professor Vigil-Hayes, I helped with web development for CellWatch.</p>
+            <p>CellWatch is an aggregation tool used to geographically represent the connectivity of broadband communications in direct comparison to the FCC's own broadband map. Its purpose is to present a verifiable way for internet users to submit a challenge to the FCC regarding their posted connectivity for a specific region.</p>
+            <p>My role within the project was to implement a series of formulas which sought to aggregate and measure these connectivity KPIs based on stability and usability over space and time.</p>
+            <p>In my free time I enjoy:</p>
+            <ul>
+                <li><strong>Magic: The Gathering.</strong> I am an avid player, especially of the commander format. I enjoy putting together new deck strategies. Building new synergies of cards and finding different avenues of success is immensely gratifying, and putting it into practice within a live game is even more so.</li>
+                <li><strong>Music production and drumming.</strong> I like to dabble with music DAWs (Digital Audio Workstations) and drumming. While still a novice in terms of my drumming ability, having the knowledge does aid in my creative process when it comes to rhythm and drum arrangements digitally.</li>
+            </ul>
             <img src="siteImages/aminatou-veil-piercer.jpg" alt="Magic card, Aminatou Veil Piercer">
             <img src="siteImages/belbe-corrupted-observer.jpeg" alt="Magic card, Belbe Corrupted Observer">
-            <img src="siteImages/alesha-who-smiles-at-death.jpeg" alt=" Magic card, Alesha Who Smiles at Death">
-            <p><em>My three current favorite commander cards for Magic The Gathering</em></p>
+            <img src="siteImages/alesha-who-smiles-at-death.jpeg" alt="Magic card, Alesha Who Smiles at Death">
+            <p><em>My three current favorite commander cards for Magic: The Gathering</em></p>
         </section>
-        <section id="projects">
+        <section id="projects" aria-label="projects-header">
             <h2>Projects</h2>
             <article>
                 <h3><a href="https://cellwatch.cc.gatech.edu/">CellWatch</a></h3>
                 <p>Web development and backend pipeline optimization built based on <a href="https://arxiv.org/abs/2510.21162">Quality of Coverage (QoC)</a></p>
-                <p>For this project I had some hands on experience with both javascript and python, as well as some minor adjustments to CSS.</p>
+                <p>For this project I had hands on experience with:</p>
+                <ul>
+                    <li>JavaScript</li>
+                    <li>Python</li>
+                    <li>Minor adjustments to CSS</li>
+                </ul>
             </article>
         </section>
-        <section id="contact">
+        <section id="contact" aria-label="contact-header">
             <h2>Contact</h2>
             <address>
                 <p>coxjaso8@msu.edu</p>
