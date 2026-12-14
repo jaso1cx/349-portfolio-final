@@ -261,6 +261,10 @@ article p:last-child {
     margin-bottom: 0;
 }
 
+/*If I wanted to implement figures/images within my project section what would be the best way to structure this within my html and css to be able to have it seperately interact from the previous rules laid out by my stylesheet. Ideally I want to have these images centered within each projects section. */
+
+/*Above is the prompt used with co-pilot to give me a reference point for what functions I could use to make this happen which ultimately ended up being figure and figcaption. */
+
 article figure {
     margin: 0;
 }
