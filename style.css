@@ -37,7 +37,7 @@ header {
     background-color: var(--secondary-bg);
     border: 2px solid var(--border-color);
     padding: 1em;
-    border-radius: 0.5em;
+    border-radius: 0.25em;
 }
 
 header img {
@@ -45,7 +45,7 @@ header img {
     width: 5em;
     height: 5em;
     border: 3px solid var(--border-color);
-    border-radius: 0.5em;
+    border-radius: 0.25em;
 }
 
 @media (min-width: 501px) {
@@ -54,7 +54,19 @@ header img {
     }
 
     header img {
-        width: 5em;
+        width: 4.2em;
+        height: 5em;
+    }
+}
+
+@media (min-width: 801px) {
+    header {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    header img {
+        width: 4.2em;
         height: 5em;
     }
 }
@@ -96,7 +108,7 @@ nav a {
     background-color: var(--accent-color);
     color: var(--accent-text);
     border: 2px solid var(--border-color);
-    border-radius: 0.5em;
+    border-radius: 0.25em;
     font-family: Georgia, 'Times New Roman', Times, serif;
     font-weight: bold;
 }
@@ -107,7 +119,7 @@ nav button {
     background-color: var(--accent-color);
     color: var(--accent-text);
     border: 2px solid var(--border-color);
-    border-radius: 0.5em;
+    border-radius: 0.25em;
     font-family: Georgia, 'Times New Roman', Times, serif;
     font-weight: bold;
 }
@@ -124,9 +136,18 @@ section {
     border-left: 4px solid var(--border-color);
 }
 
+section ul {
+    margin: 0 1em;
+    padding-left: 1.25em;
+}
+
+section li {
+    margin-bottom: 1em;
+}
+
 #projects {
     background-color: var(--secondary-bg);
-    border-radius: 0.5em;
+    border-radius: 0.25em;
 }
 
 /*Create a CSS Grid for the main img section so that the pictures all have their own column in a 3 column layout above 1200px or down to a 2 column layout when above 500px.  Have these pictures fit neatly and centered, and align their descriptive text (the paragraph directly below them) to be centered. Do not edit the html file, use @media queries for dealing with grid changes.*/
@@ -176,7 +197,7 @@ h1 {
     padding: 0.25em;
     background-color: var(--secondary-bg);
     border: 2px solid var(--border-color);
-    border-radius: 0.5em;
+    border-radius: 0.25em;
     font-family: Georgia, 'Times New Roman', Times, serif;
     font-size: 1.5em;
     line-height: 1.25;
@@ -189,7 +210,7 @@ h2 {
     background-color: var(--accent-color);
     border: 2px solid var(--border-color);
     color: var(--accent-text);
-    border-radius: 0.5em;
+    border-radius: 0.25em;
     font-family: Georgia, 'Times New Roman', Times, serif;
     font-size: 1.5em;
     line-height: 1.25;
@@ -225,18 +246,32 @@ main img {
     height: auto;
     margin: 1.5em;
     border: 3px solid var(--border-color);
-    border-radius: 0.5em;
+    border-radius: 0.25em;
 }
 
 article {
     padding: 1em;
     background-color: var(--primary-bg);
     border: 2px solid var(--border-color);
-    border-radius: 0.5em;
+    border-radius: 0.25em;
 }
 
 article p:last-child {
     margin-bottom: 0;
+}
+
+article figure {
+    margin: 0;
+}
+
+article img {
+    width: min(100%, 32em);
+    margin: auto;
+}
+
+article figcaption {
+    text-align: center;
+    margin: 0.5em;
 }
 
 footer {
